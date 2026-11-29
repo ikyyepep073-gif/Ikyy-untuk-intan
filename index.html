@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#2b1027">
+<title>Untuk Intan — dari Ikyy, dengan cinta</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+:root{--rose:#ff9db8;--pink:#ffd6e2;--cream:#fff4ed;--wine:#2b1027;--muted:#d8b9c9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wine);color:var(--cream);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;background:radial-gradient(circle at 15% 20%,#78365c55,transparent 28%),radial-gradient(circle at 85% 70%,#a33d6650,transparent 30%),linear-gradient(135deg,#1d0b20,#38162f 55%,#1d0b20);z-index:-2}
+#stars{position:fixed;inset:0;pointer-events:none;z-index:-1;overflow:hidden}.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;opacity:.55;animation:twinkle 3s infinite ease-in-out alternate}@keyframes twinkle{to{opacity:.12;transform:scale(.5)}}
+main{width:min(100% - 36px,900px);margin:auto}.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:70px 0 50px;position:relative}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:var(--pink);font-size:.72rem}.hero h1{font:600 clamp(3.1rem,11vw,7.2rem)/.98 'Playfair Display',serif;margin:24px 0 18px}.hero h1 span{display:block;color:var(--rose);font-style:italic}.subtitle{max-width:560px;margin:0 auto;color:#f1dce6;line-height:1.8}.hero-photo{width:min(58vw,245px);aspect-ratio:3/4;object-fit:cover;border-radius:48% 48% 28px 28px;border:5px solid #ffd6e277;box-shadow:0 0 0 10px #ffffff0a,0 20px 65px #ff8fb955;margin:28px auto 0;display:block}.hero-caption{font:italic 1.05rem 'Playfair Display';color:#ffd6e2;margin-top:14px}
+button,.button{border:1px solid #ffc1d5aa;background:linear-gradient(135deg,#e879a0,#a94475);color:white;padding:14px 23px;border-radius:999px;font:600 .95rem 'DM Sans';cursor:pointer;box-shadow:0 10px 35px #e879a033;transition:.25s;text-decoration:none;display:inline-block}
+button:hover,.button:hover{transform:translateY(-3px);box-shadow:0 14px 40px #e879a055}.hero button{margin-top:30px}.scroll{position:absolute;bottom:24px;color:#d8b9c9;font-size:.75rem;letter-spacing:.18em}
+section{padding:85px 0;text-align:center}.kicker{color:var(--rose);letter-spacing:.22em;text-transform:uppercase;font-size:.7rem}.section-title{font:600 clamp(2.1rem,7vw,3.8rem)/1.1 'Playfair Display',serif;margin:15px 0 18px}.lead{max-width:650px;margin:0 auto;color:#e7ccda;line-height:1.9}
+.card{margin:35px auto 0;max-width:720px;padding:clamp(24px,6vw,48px);border:1px solid #ffc6d52b;border-radius:28px;background:linear-gradient(145deg,#ffffff0e,#ffffff05);box-shadow:0 20px 70px #10050f55;backdrop-filter:blur(10px)}
+.letter{font:500 clamp(1.05rem,3vw,1.35rem)/2 'Playfair Display',serif;color:#ffedf3;text-align:left;white-space:pre-line}.signature{font:italic 1.5rem 'Playfair Display';color:var(--rose);text-align:right;margin-top:25px}
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:35px auto 0;max-width:650px}.timebox{padding:20px 8px;border-radius:20px;background:#ffffff0c;border:1px solid #ffc6d52c}.timebox b{display:block;font:600 clamp(1.8rem,6vw,3rem) 'Playfair Display';color:var(--rose)}.timebox small{color:#e4c7d6;letter-spacing:.12em;text-transform:uppercase;font-size:.62rem}
+.memories{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:35px}.memory{min-height:240px;border-radius:22px;border:1px solid #ffc6d577;background:linear-gradient(145deg,#f6a9c333,#6d315744);display:flex;align-items:flex-end;justify-content:center;padding:18px;color:#fff;line-height:1.6;overflow:hidden;position:relative;box-shadow:0 15px 35px #10050f55}.memory img{position:absolute;width:100%;height:100%;object-fit:cover;inset:0;transition:transform .6s}.memory:hover img{transform:scale(1.06)}.memory span{background:#2b1027b8;padding:8px 14px;border-radius:30px;backdrop-filter:blur(8px)}.memory span{position:relative;z-index:1;text-shadow:0 2px 8px #250c20}
+.promise{font:italic 1.45rem/1.8 'Playfair Display';color:#ffe5ed}.big-heart{font-size:3rem;display:inline-block;animation:beat 1.2s infinite}@keyframes beat{0%,100%{transform:scale(1)}50%{transform:scale(1.18)}}
+footer{text-align:center;padding:45px 0 65px;color:#c9a7b9;font-size:.85rem}footer strong{color:var(--rose)}
+#surprise{display:none;margin-top:28px;font:italic clamp(1.25rem,4vw,1.8rem)/1.7 'Playfair Display';color:#ffe7ef}
+#musicNote{font-size:.78rem;color:#c9a7b9;margin-top:12px}
+.petal{position:fixed;top:-30px;z-index:5;pointer-events:none;animation:fall linear forwards;opacity:.75}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:620px){.memories{grid-template-columns:repeat(2,1fr)}.memory{min-height:190px}.counter{gap:7px}.timebox{padding:16px 3px}.timebox small{font-size:.52rem}.hero{min-height:92svh}}
+</style>
+</head>
+<body>
+<div id="stars"></div>
+<main>
+<header class="hero">
+  <div>
+    <div class="eyebrow">sebuah halaman kecil, untuk seseorang yang istimewa</div>
+    <h1>Dear <span>Intan.</span></h1>
+    <p class="subtitle">Ada banyak hal indah di dunia ini, tapi salah satu yang paling aku syukuri adalah kesempatan untuk mengenal dan menyayangimu.</p>\n    <img class="hero-photo" src="foto/intan-01.jpg" alt="Potret Intan"><div class="hero-caption">My favorite person, my favorite story. — Ikyy ♡</div>
+    <button onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Buka surat kecilku ♡</button>
+  </div>
+  <div class="scroll">SCROLL PELAN-PELAN ↓</div>
+</header>
+
+<section id="letter">
+  <div class="kicker">dari hati Ikyy</div>
+  <h2 class="section-title">Untuk Intan,<br><i>rumah bagi banyak rasa.</i></h2>
+  <div class="card">
+    <div class="letter">Hai, Intan.
+
+Aku mungkin tidak selalu pandai merangkai kata, tapi ada satu hal yang ingin selalu kamu tahu: kehadiranmu berarti banyak buatku.
+
+Terima kasih sudah menjadi bagian dari hari-hariku. Terima kasih untuk setiap tawa, cerita, perhatian kecil, dan momen sederhana yang terasa istimewa karena ada kamu.
+
+Aku tidak bisa menjanjikan bahwa setiap hari akan selalu sempurna. Tapi aku ingin terus belajar memahami kamu, menjaga perasaanmu, dan memilih kamu—bahkan di hari-hari yang tidak mudah.
+
+Kalau suatu saat dunia terasa melelahkan, semoga kamu ingat bahwa ada Ikyy yang selalu ingin menjadi tempatmu pulang, tempatmu bercerita, dan seseorang yang akan mendengarkanmu.
+
+Aku sayang kamu. Lebih dari yang bisa ditampung halaman kecil ini.</div>
+    <div class="signature">— Ikyy ♡</div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">sejak hari itu</div>
+  <h2 class="section-title">Cerita kita sedang bertumbuh.</h2>
+  <p class="lead">Sejak 10 Mei 2026, setiap detik menjadi bagian dari perjalanan yang ingin terus kita rawat.</p>
+  <div class="counter" aria-label="Waktu sejak 10 Mei 2026">
+    <div class="timebox"><b id="days">0</b><small>Hari</small></div>
+    <div class="timebox"><b id="hours">0</b><small>Jam</small></div>
+    <div class="timebox"><b id="minutes">0</b><small>Menit</small></div>
+    <div class="timebox"><b id="seconds">0</b><small>Detik</small></div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">potongan cerita</div>
+  <h2 class="section-title">Our little memories.</h2>
+  <p class="lead">Tiga ruang kecil untuk kenangan favorit kalian. Ganti kotak-kotak ini dengan foto berdua agar halaman ini terasa makin personal.</p>
+  <div class="memories">
+    <div class="memory"><img src="foto/intan-02.jpg" alt="Kenangan Intan 2"><span>♡ Cantik dalam hal sederhana</span></div>
+    <div class="memory"><img src="foto/intan-03.jpg" alt="Kenangan Intan 3"><span>♡ Senyummu, favoritku</span></div>
+    <div class="memory"><img src="foto/intan-04.jpg" alt="Kenangan Intan 4"><span>♡ Satu lagi alasan untuk tersenyum</span></div>
+    <div class="memory"><img src="foto/intan-05.jpg" alt="Kenangan Intan 5"><span>♡ Momen yang ingin kusimpan</span></div>
+    <div class="memory"><img src="foto/intan-06.jpg" alt="Kenangan Intan 6"><span>♡ Selalu istimewa</span></div>
+    <div class="memory"><img src="foto/intan-07.jpg" alt="Kenangan Intan 7"><span>♡ My favorite girl</span></div>
+  </div>
+</section>
+
+
+<section id="pesan-khusus">
+  <div class="kicker">dari Ikyy, dengan sepenuh hati</div>
+  <h2 class="section-title">Maaf, terima kasih,<br><i>dan aku sayang kamu.</i></h2>
+  <div class="card">
+    <div class="letter">Haii wanita hebatkuu, aku minta maaf kalau aku sering ga sadar udah bikin kamu capek, aku minta maaf buat semua sikap yang mungkin nyakitin kamu tanpa aku sadari bahkan sesering ituu, kadang bukan maksud aku nyakitin, cuma aku belum bisa ngatur egoku dengan baik,
+
+Terimakasih karna tetap sabar, tetap ada, dan tetap sayang meski aku sering nimbulin masalah, terimakasih sudah bertahan, bahkan saat aku susah dimengerti, terimakasih sudah tetap mencintaiku dengan cara yang begitu tulus dan terimakasih karena disetiap kurangku, kamu selalu kasih lebih banyak cinta,
+
+Aku sayang, sayang bangett pokoknya sama kamu, tapi maaf kalau aku belum bisa jadi apa yang kamu mau, aku menyayangimu dengan caraku, maka dari itu aku butuh kamu buat terus ada disini sama akuu, tegur kalau kalau aku salah, ajarin aku bagaimana caranya agar jadi orang yang kamu cari selama ini, karna aku tau selama inii kamu masih nyarii orang yang bener" kamu mauu, tapi tenang aja bukan karna aku belum bisa-nurutin ituu berarti aku gabisa, aku disinii iyaa aku orangnya hehe.
+
+Aku bakalan jadii orangg yang kamu cari" selama ini, jangan tinggalin aku yaa? Aku sayang banget sama kamu love youuu untukkkk wanitaaa kecilkuu. 🤍🤍</div>
+    <div class="signature">Selalu, Ikyy 🤍</div>
+  </div>
+</section>
+
+<section>
+  <div class="kicker">sebuah janji kecil</div>
+  <h2 class="section-title">I choose you, Intan.</h2>
+  <div class="card">
+    <div class="big-heart">♥</div>
+    <p class="promise">“Bukan karena setiap hari selalu mudah, tetapi karena bersamamu, aku ingin terus mengusahakan hal-hal baik. Hari ini, esok, dan selama kita masih saling menggenggam.”</p>
+    <button onclick="showSurprise()">Ada satu hal lagi…</button>
+    <div id="surprise">Intan, kalau aku boleh mengulang satu hal, aku tetap ingin bertemu denganmu. Terima kasih sudah hadir di hidupku. Aku sayang kamu. ♡<br><br>— Ikyy</div>
+  </div>
+</section>
+<footer>
+  Dibuat dengan banyak rasa sayang oleh <strong>Ikyy</strong>, khusus untuk <strong>Intan</strong>.<br>
+  <span style="display:block;margin-top:10px">10.05.2026 · and our story continues…</span>
+</footer>
+</main>
+<script>
+const starfield=document.getElementById('stars');
+for(let i=0;i<90;i++){const s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDelay=Math.random()*3+'s';starfield.appendChild(s)}
+const start=new Date(2026,4,10,0,0,0);
+function update(){let diff=Math.max(0,Date.now()-start.getTime());let d=Math.floor(diff/86400000);let h=Math.floor(diff/3600000)%24;let m=Math.floor(diff/60000)%60;let s=Math.floor(diff/1000)%60;document.getElementById('days').textContent=d;document.getElementById('hours').textContent=h;document.getElementById('minutes').textContent=m;document.getElementById('seconds').textContent=s}
+update();setInterval(update,1000);
+function showSurprise(){const el=document.getElementById('surprise');el.style.display='block';el.scrollIntoView({behavior:'smooth',block:'center'});for(let i=0;i<24;i++)setTimeout(makePetal,i*90)}
+function makePetal(){const p=document.createElement('div');p.className='petal';p.textContent=['♥','♡','✿','🌸'][Math.floor(Math.random()*4)];p.style.left=Math.random()*100+'vw';p.style.fontSize=(14+Math.random()*18)+'px';p.style.animationDuration=(4+Math.random()*4)+'s';document.body.appendChild(p);setTimeout(()=>p.remove(),8500)}
+setInterval(()=>{if(Math.random()>.35)makePetal()},1500);
+</script>
+</body>
+</html>
